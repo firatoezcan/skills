@@ -14,7 +14,7 @@ Decide what is reversible and in scope yourself, from the code and the product's
 ## Find the box
 
 1. Name the feature by what a person or an agent does with it: its commands or endpoints, or the operation another part of the system needs.
-2. Read the imports of its files. Files that import each other, and that other code reaches through a few points, are one box. A file that many features import is a lower box. A file that two features reach into belongs to one of them.
+2. Read the imports of its files with the `module-graph-gravity` skill. Files that import each other, and that other code reaches through a few points, are one box. A file that many features import is a lower box. A file that two features reach into belongs to one of them.
 3. Reshape the box that already owns the concern before you create another.
 4. Put the box in one place. It is a package when it can be tested without the application's routes, authorization and startup. Otherwise it is one folder inside the application.
 
